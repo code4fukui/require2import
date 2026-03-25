@@ -1,19 +1,25 @@
 # require2import
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This tool converts CommonJS `require()` statements to ES6 `import` statements.
+require2import helper
 
-## Demo
-https://code4fukui.github.io/requi2import/
+**Live demo**: https://code4fukui.github.io/requi2import/
 
-## Features
-- Converts `require()` statements to `import` statements
-- Handles both single and object destructuring imports
-- Automatically appends `.js` extension if missing
+## Technology Stack
 
-## Usage
-1. Copy your CommonJS module code into the text area.
-2. Click the "convert" button to see the ES6 `import` version.
+**Browser modules (ES imports):**
+
+- [`esprima.min.js`](https://code4fukui.github.io/esprima/es/esprima.min.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/requi2import/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
